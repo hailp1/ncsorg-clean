@@ -1,0 +1,14 @@
+tunnel: f3e5bbf2-3607-4225-850a-a39f54da02c2
+credentials-file: /home/ncskit/.cloudflared/f3e5bbf2-3607-4225-850a-a39f54da02c2.json
+
+ingress:
+  # Quy tắc 1: Trỏ tên miền chính đến Frontend (cổng 3002)
+  - hostname: app.ncskit.org
+    service: http://localhost:3002
+
+  # Quy tắc 2: Trỏ tên miền phụ 'api' đến Backend (cổng 8000)
+  - hostname: api.app.ncskit.org
+    service: http://localhost:8000
+
+  # Quy tắc cuối cùng: Bắt buộc phải có
+  - service: http_status:404

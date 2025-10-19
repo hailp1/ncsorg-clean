@@ -1,0 +1,6 @@
+tunnel: 2c3b9f8d-bfa6-4b69-95a1-87a646f70fca
+credentials-file: /home/ncskit/.cloudflared/2c3b9f8d-bfa6-4b69-95a1-87a646f70fca.json
+ingress:
+  - hostname: app.ncskit.org
+    service: http://localhost:80
+  - service: http_status:404

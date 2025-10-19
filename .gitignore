@@ -1,0 +1,7 @@
+# Dependencies
+/node_modules
+thesis-dashboard-v2/apps/web/node_modules
+# Build artifacts
+/out
+/build
+.env
